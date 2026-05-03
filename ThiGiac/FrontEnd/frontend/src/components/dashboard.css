@@ -1,0 +1,42 @@
+.dash-container {
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 12px;
+}
+
+.dash-title {
+  font-size: 22px;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.dash-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.dash-table thead {
+  background: #4c8bf5;
+  color: white;
+  text-align: left;
+}
+
+.dash-table th, 
+.dash-table td {
+  padding: 12px 14px;
+  font-size: 14px;
+  border-bottom: 1px solid #eee;
+}
+
+.dash-table tbody tr:hover {
+  background: #f1f6ff;
+  cursor: pointer;
+}
+
+.dash-table tbody tr:last-child td {
+  border-bottom: none;
+}
